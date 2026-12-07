@@ -8,7 +8,7 @@ A make.fun entry for the [Quantum One-Liner Sprint](https://make.fun/bounty/u-ad
 
 ## Entry
 
-> I was a genius for 40 microseconds, then someone opened the lab door and I forgot everything.
+> I spent the whole simulation in every state at once, then you looked, and now I just have this one really embarrassing opinion.
 
 ## How it works
 

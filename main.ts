@@ -6,7 +6,7 @@ import * as path from "node:path";
 // nobody disturbs it, and the most mundane disturbance (a door opening)
 // collapses the whole thing. No physics lecture, no cat, no pun on jargon.
 const LINE =
-  "I was a genius for 40 microseconds, then someone opened the lab door and I forgot everything.";
+  "I spent the whole simulation in every state at once, then you looked, and now I just have this one really embarrassing opinion.";
 
 // The competition gate: entry.txt must be 1–280 characters of non-whitespace
 // UTF-8 text. Enforce it here so a bad line fails loudly instead of scoring 0.
